@@ -9,5 +9,5 @@ DJANGO_SUPERUSER_PASSWORD=value
 
 (donde 'value' serán los valores comunicados por el coder que creó el superuser y que será necesario introducir en el navegador cuando se desee acceder al panel admin)
 
-el fichero .env debe ser creado por cada developer en la misma carpeta que el fichero manage.py. Django accede a los datos que contiene el fichero .env ya que cuando se ejecuta un comando de django (python manage.py ....) al comienzo del fichero manage.py se ha añadido la instrucción dotenv.load_dotenv()
+el fichero .env debe ser creado por cada developer en la misma carpeta en que se encuentra el fichero manage.py. Django accede a los datos que contiene el fichero .env ya que cuando se ejecuta un comando de django (python manage.py ....) al comienzo del fichero manage.py se ha añadido la instrucción dotenv.load_dotenv()
 *el modulo dotenv ha sido instalado con pip install python-dotenv y está incluído en el fichero requirements.txt (los coders tendrán pues que actualizar su entorno virtual para instalar este paquete ejecutando `pip install -r requirements.txt`)
