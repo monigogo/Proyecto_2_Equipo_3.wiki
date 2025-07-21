@@ -42,7 +42,8 @@ DJANGO_SUPERUSER_PASSWORD=buttpass
 ¡¡¡ojo!!! postgres, por defecto, corre en el puerto 5432 de tu máquina, pero yo lo tengo corriendo en mi máquina en el puerto 5433 porque WSL da problemas y detecta el puerto 5432 como ocupado aunque en realidad no  lo esté. De modo que comprueba en que puerto está corriendo postgres en tu máquina y escribe ese valor en la última línea (DB_PORT=5433)
 
 ### CUANDO TERMINES DE HACER LOS TESTS RECUERDA COMENTAR LOS VALORES DE LA BASE DE DATOS DE TESTS Y DESCOMENTAR LOS DE LA Supabase:
-
+`
+```
 `DJANGO_SUPERUSER_USERNAME=buttuser`
 
 `DJANGO_SUPERUSER_EMAIL=buttuser@example.com`
@@ -70,3 +71,4 @@ DJANGO_SUPERUSER_PASSWORD=buttpass
  #   `DB_HOST=localhost`
 
  #   `DB_PORT=5433`
+```
