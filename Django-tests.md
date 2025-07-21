@@ -24,7 +24,7 @@ DJANGO_SUPERUSER_PASSWORD=buttpass
 
 # DB_HOST=aws-0-eu-north-1.pooler.supabase.com
 
-# DB_PORT=6543```
+# DB_PORT=6543
 
 `# .env file for LOCAL testing`
 
@@ -37,6 +37,7 @@ DJANGO_SUPERUSER_PASSWORD=buttpass
     `DB_HOST=localhost`
 
     `DB_PORT=5433`
+```
 
 ¡¡¡ojo!!! postgres, por defecto, corre en el puerto 5432 de tu máquina, pero yo lo tengo corriendo en mi máquina en el puerto 5433 porque WSL da problemas y detecta el puerto 5432 como ocupado aunque en realidad no  lo esté. De modo que comprueba en que puerto está corriendo postgres en tu máquina y escribe ese valor en la última línea (DB_PORT=5433)
 
