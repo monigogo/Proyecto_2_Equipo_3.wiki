@@ -5,6 +5,7 @@ cuando ejecutamos el comando `python manage.py test folder_name` django busca un
 y generamos nosotros un usuario temporal, con su password y su base de datos para tests....:
 
 `postgres=# CREATE USER testuser WITH PASSWORD 'testpassword' CREATEDB;`
+
 `postgres=# CREATE DATABASE testdb OWNER testuser;`
 
 Salimos de postgres (tecleando \q). Para que Django conecte ahora con esta base de datos, en lugar de con la remota de Supabase, debemos, en nuestro fichero .env comentar los valores de Supabase y añadir los de la base de datos local para tests, Tu fichero .env debe ser así:
